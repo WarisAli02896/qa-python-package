@@ -1,0 +1,16 @@
+{
+  "build_version": "v1.0.0",
+  "suite_name": "Regression suite_info",
+  "date": "2026-02-20 13:02:21",
+  "duration": "2.67s",
+  "branch": "main",
+  "triggered_by": "Automation",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "your_name": "Waris ali",
+  "your_position": "Senior Test Automation Engineer",
+  "results": [],
+  "html_report_path": "/Users/admin/PycharmProjects/python-packages/reports/Report.html"
+}

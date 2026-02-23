@@ -26,7 +26,3 @@ Thumbs.db
 
 # Runtime config written by test runner
 .run_config.json
-
-# Reports (generated on each run)
-reports/
-summary.json

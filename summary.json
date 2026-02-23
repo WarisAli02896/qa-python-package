@@ -1,0 +1,15 @@
+{
+  "build_version": "v1.0.0",
+  "suite_name": "Regression suite_info",
+  "date": "2026-02-20 12:55:36",
+  "duration": "6.93s",
+  "branch": "main",
+  "triggered_by": "Automation",
+  "total": 8,
+  "passed": 0,
+  "failed": 8,
+  "skipped": 0,
+  "your_name": "Waris ali",
+  "your_position": "Senior Test Automation Engineer",
+  "results": []
+}
